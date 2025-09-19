@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Бесчеловечный Бизнес-Клуб</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <video class="hellfire-bg" id="hellfire-bg" autoplay muted loop playsinline>
+    <source src="assets/menu/hellfire-bg.webm" type="video/webm">
+    <!-- Добавляем этот источник с MP4 -->
+    <source src="assets/menu/hellfire-bg.mp4" type="video/mp4">
+    Ваш браузер не поддерживает видео.
+</video>
+    <!-- Экран загрузки -->
+    <div class="loader">
+      <div class="loader-spinner"></div>
+    </div>
+    <!-- Экран меню -->
+    <div id="menu-screen" class="screen">
+      <h1 class="title">БЕСЧЕЛОВЕЧНЫЙ <br> БИЗНЕС-КЛУБ</h1>
+      <p class="subtitle">by ActiveUsers</p>
+      <button class="btn btn-primary" id="join-btn">ВСТУПИТЬ</button>
+    </div>
+    <!-- Экран с текстом -->
+    <div id="text-screen" class="screen">
+      <div class="text-plate">
+        <p class="message-text">
+          Онлайн-образование, сообщества и бизнес-клубы без автоматизации — адский ад для основателя. Наш небольшой аттракцион покажет, как технологии бесчеловечного бизнеса спасают собственников от человеческого фактора и лишних расходов. 
+          AU-Ready? Нажмите кнопку ниже, чтобы запустить кромешную автоматизацию!
+        </p>
+        <button class="btn btn-secondary" id="start-btn">ОБЕСЧЕЛОВЕЧИТЬ</button>
+      </div>
+    </div>
+    <!-- Игровой экран -->
+    <div id="game-screen" class="screen">
+      <div class="progress-container">
+        <div class="progress-label">УРОВЕНЬ БЕСЧЕЛОВЕЧНОСТИ</div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+      <div class="slide-container">
+        <!-- Слайды будут генерироваться через JavaScript -->
+      </div>
+    </div>
+    <!-- Финальный экран -->
+    <div id="final-screen" class="screen">
+      <div class="final-frame">
+        <div class="final-content">
+          <h2 class="final-title">ДОБРО ПОЖАЛОВАТЬ В КЛУБ <br> БЕСЧЕЛОВЕЧНОГО ИНФОБИЗА</h2>
+          <p class="final-message">НАЖМИ ИЛИ ОТСКАНИРУЙ <br> ЧТОБЫ ПОЛУЧИТЬ БОНУС</p>
+<img src="assets/qr/qr-code.png" alt="Отсканируй QR-код" class="qr-code" id="qr-code">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
